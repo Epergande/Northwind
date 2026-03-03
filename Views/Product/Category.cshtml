@@ -1,0 +1,18 @@
+@model IEnumerable<Category>
+
+<div class="p-4"><h4>Category Listing</h4></div>
+ <ul class="list-group w-50 ms-4">
+    @foreach (Category category in Model)
+    {
+      
+     
+  <li class="list-group-item">
+  
+      <a asp-controller="Product" asp-action="Products" asp-route-id="@category.CategoryId">@category.CategoryName</a>  
+      - @category.Description 
+             
+  </li>
+
+}
+</ul>
+
